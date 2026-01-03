@@ -24,8 +24,31 @@ No physical evidence was ever recovered, and no accidents were officially linked
 By the early 1980s, sightings became less frequent and eventually stopped altogether. The cause of the reported phenomenon remains unknown.
 
 
-## The Enfield Poltergeist
-A series of disturbances reported in London in the late 1970s.
+## The Ashwood Apartment Disturbances (2006)
+
+**Location:** Ashwood Apartments, Illinois  
+**Date:** 2006
+
+The Ashwood Apartment Disturbances refer to a series of unexplained events reported by residents of a multi-unit apartment complex in Illinois during 2006.
+
+### Background
+Ashwood Apartments is a mid-sized residential complex constructed in the late 1980s. Prior to 2006, the building had no documented history of unusual activity.
+
+### Reported Activity
+Residents began reporting disturbances in early 2006, including:
+- Repeated knocking on apartment doors with no one present  
+- Objects moving or falling without explanation  
+- Unexplained cold areas within individual units  
+
+Several residents reported hearing voices calling their names from empty rooms. Maintenance workers claimed elevator doors opened and closed without input, and security logs recorded motion alerts in unoccupied hallways.
+
+### Psychological Effects
+Some residents reported insomnia, anxiety, and feelings of being watched while inside the building. A small number of tenants relocated temporarily due to discomfort, though no official evacuation occurred.
+
+### Investigation and Resolution
+Building management conducted inspections but reported no structural or electrical issues that could explain the incidents. By late 2006, reports gradually decreased.
+
+The disturbances ceased entirely by early 2007. No definitive explanation was established.
 
 ### The Walchester House Incident (1993)
 
