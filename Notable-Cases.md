@@ -1,7 +1,15 @@
 # Notable Cases
 
-## The Bell Witch
-A legendary haunting reported in Tennessee during the early 19th century.
+## The Hollow Creek Road Apparition (1978)
+
+**Location:** Hollow Creek Road, West Virginia  
+**Date:** 1978
+
+The Hollow Creek Road Apparition refers to a series of reported encounters involving a humanoid figure observed along a rural roadway in West Virginia during the late 1970s.
+
+### Background
+Hollow Creek Road is a narrow, wooded stretch of land located several miles outside the nearest town. During the 1970s, the area was sparsely populated and poorly lit, with no streetlights and limited traffic after dark
+
 
 ## The Enfield Poltergeist
 A series of disturbances reported in London in the late 1970s.
