@@ -50,7 +50,7 @@ Building management conducted inspections but reported no structural or electric
 
 The disturbances ceased entirely by early 2007. No definitive explanation was established.
 
-### The Walchester House Incident (1993)
+## The Walchester House Incident (1993)
 
 **Location:** 116 Simi Court, New Jersey  
 **Date:** 1993
