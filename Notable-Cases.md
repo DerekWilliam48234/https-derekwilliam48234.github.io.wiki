@@ -86,7 +86,7 @@ Following the trial, the house was abandoned for several decades. Neighbors and 
 Individuals who entered the abandoned structure reported sensations of pressure, whispering voices, and visual distortions within the walls, particularly in the basement area.
 
 ### Later Developments
-In 2014, the property was sold and renovation attempts were made. Workers reported tools moving without explanation, unexplained voices, and scratching sounds beneath the basement floor. One worker resigned after claiming to see a figure reflected in a window that disappeared upon turning around.
+In 2015, the property was sold, and renovation attempts were made. Workers reported tools moving without explanation, unexplained voices, and scratching sounds beneath the basement floor. One worker resigned after claiming to see a figure reflected in a window that disappeared upon turning around.
 
 ### Interpretations
 Local belief regarding the incident varies. Some claim the spirits of the Walchester family remain bound to the house, while others believe an unidentified entity continues to inhabit the basement, drawing attention through fear and curiosity.
