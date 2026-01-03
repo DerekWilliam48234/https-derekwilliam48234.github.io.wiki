@@ -52,7 +52,7 @@ The disturbances ceased entirely by early 2007. No definitive explanation was es
 
 ## The Walchester House Incident (1993)
 
-**Location:** 100 Simi Court, New Jersey  
+**Location:** 1__ Simi Court, New Jersey  
 **Date:** 1993
 
 The Walchester House Incident refers to a series of reported paranormal events and a family homicide that occurred in 1993 at a private residence located at 116 Simi Court in New Jersey.
