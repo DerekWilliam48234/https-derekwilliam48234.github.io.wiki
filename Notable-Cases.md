@@ -8,7 +8,20 @@
 The Hollow Creek Road Apparition refers to a series of reported encounters involving a humanoid figure observed along a rural roadway in West Virginia during the late 1970s.
 
 ### Background
-Hollow Creek Road is a narrow, wooded stretch of land located several miles outside the nearest town. During the 1970s, the area was sparsely populated and poorly lit, with no streetlights and limited traffic after dark
+Hollow Creek Road is a narrow, wooded stretch of land located several miles outside the nearest town. During the 1970s, the area was sparsely populated and poorly lit, with no streetlights and limited traffic after dark.
+
+### Reported Sightings
+Beginning in early 1978, multiple drivers reported seeing a pale, motionless figure standing near the roadside at night. Witnesses described the figure as tall, thin, and lacking clear facial features. Some claimed the figure appeared suddenly in headlights and vanished when approached.
+
+Several reports described the figure standing unnaturally still for extended periods, even during heavy rain or strong winds.
+
+### Escalation
+Later accounts claimed the apparition began appearing closer to vehicles, sometimes in the middle of the road. A small number of witnesses reported hearing faint breathing sounds or knocking on their car windows despite no one being visible outside.
+
+No physical evidence was ever recovered, and no accidents were officially linked to the sightings.
+
+### Decline of Reports
+By the early 1980s, sightings became less frequent and eventually stopped altogether. The cause of the reported phenomenon remains unknown.
 
 
 ## The Enfield Poltergeist
