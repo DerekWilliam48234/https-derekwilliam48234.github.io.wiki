@@ -1,0 +1,1 @@
+Welcome to the most reliable source for ghost stories not heavily supported by the public media!
