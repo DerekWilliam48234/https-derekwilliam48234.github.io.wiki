@@ -1,11 +1,14 @@
-### Navigation
+### Pages
 - [[Home]]
 - [[About]]
+- [[FAQ]]
+
+### Archive
 - [[Notable Cases]]
-- [[Locations]]
-- [[Sources]]
 - [[Timeline]]
+- [[Locations]]
 - [[Classification]]
+
+### Policies
 - [[Editorial Policy]]
 - [[Sources]]
-- [[FAQ]]
