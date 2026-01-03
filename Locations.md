@@ -5,7 +5,7 @@ Simi Valley–style residential development, central New Jersey
 
 Commonly Cited Area:
 
-Somerset County, New Jersey
+Camden County, New Jersey
 
 Suburban neighborhood bordering wooded land
 
