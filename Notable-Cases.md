@@ -6,4 +6,46 @@ A legendary haunting reported in Tennessee during the early 19th century.
 ## The Enfield Poltergeist
 A series of disturbances reported in London in the late 1970s.
 
-## The Walchester Massacre
+### The Walchester House Incident (1993)
+
+**Location:** 116 Simi Court, New Jersey  
+**Date:** 1993
+
+The Walchester House Incident refers to a series of reported paranormal events and a family homicide that occurred in 1993 at a private residence located at 116 Simi Court in New Jersey.
+
+### Background
+In 1993, the Walchester family—consisting of Thomas Walchester, his wife, and their three children—moved into the residence, which was situated at the end of a wooded street and was described by neighbors as having an unsettling atmosphere. According to later accounts, the family had lived in the home for only a short period before unusual activity was reported.
+
+### Reported Paranormal Activity
+Shortly after moving in, the family claimed to experience unexplained disturbances, including:
+- Doors opening without cause  
+- Footsteps heard during nighttime hours  
+- Persistent cold temperatures in the basement  
+- Reports of whispering sounds originating beneath the floorboards  
+
+The children reportedly described seeing a figure referred to as a “man in the dark” near the basement stairs, while other family members claimed to observe shadow-like figures within the home.
+
+### Deaths and Legal Proceedings
+On an unspecified night in 1993, the reported activity intensified. Neighbors later stated that lights were seen flickering violently inside the house. By morning, all members of the Walchester family were found deceased inside the residence.
+
+Thomas Walchester was arrested and charged in connection with the deaths. During his trial, he claimed the house itself was responsible, alleging the presence of an entity located in the basement that exerted control over the family. He stated the entity demanded lives and could not be resisted.
+
+The court rejected these claims, and Walchester was found guilty.
+
+### Aftermath
+Following the trial, the house was abandoned for several decades. Neighbors and passersby later reported:
+- Lights appearing in rooms without active electricity  
+- Faint illumination from basement windows at night  
+- Reports of chanting sounds and physical discomfort near the property  
+- Animals refusing to approach the residence  
+
+Individuals who entered the abandoned structure reported sensations of pressure, whispering voices, and visual distortions within the walls, particularly in the basement area.
+
+### Later Developments
+In 2014, the property was sold and renovation attempts were made. Workers reported tools moving without explanation, unexplained voices, and scratching sounds beneath the basement floor. One worker resigned after claiming to see a figure reflected in a window that disappeared upon turning around.
+
+### Interpretations
+Local belief regarding the incident varies. Some claim the spirits of the Walchester family remain bound to the house, while others believe an unidentified entity continues to inhabit the basement, drawing attention through fear and curiosity.
+
+Reports suggest the basement door continues to open on its own.
+
